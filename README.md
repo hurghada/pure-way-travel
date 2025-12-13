@@ -1,64 +1,150 @@
-# Astro Starter Kit: Blog
+# Pureway Travel - Airport Transfer Website
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cloudflare/templates/tree/main/astro-blog-starter-template)
+Modern, multilingual website for Pureway Travel airport transfer services in Egypt.
 
-![Astro Template Preview](https://github.com/withastro/astro/assets/2244813/ff10799f-a816-4703-b967-c78997e8323d)
+## Features
 
-<!-- dash-content-start -->
+✅ Multi-language support (English, German, Polish)
+✅ WhatsApp booking integration
+✅ Comprehensive pricing tables
+✅ Interactive booking form
+✅ Responsive design (mobile-first)
+✅ Egyptian-themed design
+✅ SEO optimized
+✅ Static site generation for fast performance
 
-Create a blog with Astro and deploy it on Cloudflare Workers as a [static website](https://developers.cloudflare.com/workers/static-assets/).
+## Tech Stack
 
-Features:
-
-- ✅ Minimal styling (make it your own!)
-- ✅ 100/100 Lighthouse performance
-- ✅ SEO-friendly with canonical URLs and OpenGraph data
-- ✅ Sitemap support
-- ✅ RSS Feed support
-- ✅ Markdown & MDX support
-- ✅ Built-in Observability logging
-
-<!-- dash-content-end -->
+- **Framework**: Astro 4.0
+- **Styling**: Custom CSS with CSS Variables
+- **Fonts**: Google Fonts (Poppins)
+- **Icons**: Font Awesome 6
+- **Deployment**: Cloudflare Pages
 
 ## Getting Started
 
-Outside of this repo, you can start a new project with this template using [C3](https://developers.cloudflare.com/pages/get-started/c3/) (the `create-cloudflare` CLI):
+### Installation
 
 ```bash
-npm create cloudflare@latest -- --template=cloudflare/templates/astro-blog-starter-template
+npm install
 ```
 
-A live public deployment of this template is available at [https://astro-blog-starter-template.templates.workers.dev](https://astro-blog-starter-template.templates.workers.dev)
+### Development
 
-## 🚀 Project Structure
+```bash
+npm run dev
+```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+Visit http://localhost:4321
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+### Build for Production
 
-The `src/content/` directory contains "collections" of related Markdown and MDX documents. Use `getCollection()` to retrieve posts from `src/content/blog/`, and type-check your frontmatter using an optional schema. See [Astro's Content Collections docs](https://docs.astro.build/en/guides/content-collections/) to learn more.
+```bash
+npm run build
+```
 
-Any static assets, like images, can be placed in the `public/` directory.
+The output will be in the `dist` folder.
 
-## 🧞 Commands
+## Deployment to Cloudflare Pages
 
-All commands are run from the root of the project, from a terminal:
+### Option 1: Cloudflare Dashboard
 
-| Command                           | Action                                           |
-| :-------------------------------- | :----------------------------------------------- |
-| `npm install`                     | Installs dependencies                            |
-| `npm run dev`                     | Starts local dev server at `localhost:4321`      |
-| `npm run build`                   | Build your production site to `./dist/`          |
-| `npm run preview`                 | Preview your build locally, before deploying     |
-| `npm run astro ...`               | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help`         | Get help using the Astro CLI                     |
-| `npm run build && npm run deploy` | Deploy your production site to Cloudflare        |
-| `npm wrangler tail`               | View real-time logs for all Workers              |
+1. Go to Cloudflare Pages dashboard
+2. Click "Create a project"
+3. Connect your Git repository
+4. Set build settings:
+   - Build command: `npm run build`
+   - Build output directory: `dist`
+5. Click "Save and Deploy"
 
-## 👀 Want to learn more?
+### Option 2: Wrangler CLI
 
-Check out [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+```bash
+npx wrangler pages publish dist
+```
 
-## Credit
+## Project Structure
 
-This theme is based off of the lovely [Bear Blog](https://github.com/HermanMartinus/bearblog/).
+```
+pureway-travel/
+├── public/
+│   └── images/
+│       ├── logo.jpg
+│       ├── header.jpg
+│       └── footer.jpg
+├── src/
+│   ├── components/
+│   │   ├── Header.astro
+│   │   ├── Footer.astro
+│   │   ├── BookingForm.astro
+│   │   ├── PricingTable.astro
+│   │   ├── CarTypes.astro
+│   │   ├── LanguageSwitcher.astro
+│   │   └── WhatsAppButton.astro
+│   ├── layouts/
+│   │   └── Layout.astro
+│   ├── pages/
+│   │   ├── en/
+│   │   │   ├── index.astro
+│   │   │   ├── about.astro
+│   │   │   └── contact.astro
+│   │   ├── de/
+│   │   │   ├── index.astro
+│   │   │   ├── about.astro
+│   │   │   └── contact.astro
+│   │   └── pl/
+│   │       ├── index.astro
+│   │       ├── about.astro
+│   │       └── contact.astro
+│   ├── styles/
+│   │   └── global.css
+│   └── translations/
+│       ├── en.json
+│       ├── de.json
+│       └── pl.json
+├── astro.config.mjs
+├── package.json
+├── tsconfig.json
+└── README.md
+```
+
+## Customization
+
+### Colors
+
+Edit CSS variables in `src/styles/global.css`:
+
+```css
+:root {
+  --primary-blue: #1E5BC6;
+  --secondary-gold: #E5C687;
+  --whatsapp-green: #25D366;
+  --text-dark: #333;
+  --bg-light: #f9f9f9;
+}
+```
+
+### WhatsApp Number
+
+Update the WhatsApp number in `src/components/WhatsAppButton.astro` and `src/components/BookingForm.astro`.
+
+### Adding Images
+
+Place your images in the `public/images/` folder:
+- `logo.jpg` - Company logo
+- `header.jpg` - Hero section background
+- `footer.jpg` - Footer background
+
+### Translations
+
+Edit translation files in `src/translations/` to modify text content.
+
+## Contact
+
+- Email: purewaytravel@gmail.com
+- Phone: +20 111 220 8447
+- Instagram: @pureway.travel
+
+## License
+
+Private - All rights reserved to Pureway Travel

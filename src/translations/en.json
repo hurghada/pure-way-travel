@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "title": "Reliable Airport Transfers in Marsa Alam & Hurghada",
+    "subtitle": "Professional, safe, and comfortable transportation for tourists in Egypt",
+    "cta": "Book Your Transfer"
+  },
+  "services": {
+    "title": "Our Services",
+    "taxi": {
+      "title": "Private Taxi",
+      "description": "Comfortable sedan for up to 3 passengers with luggage",
+      "passengers": "1-3 passengers"
+    },
+    "minibus": {
+      "title": "Minibus",
+      "description": "Spacious van for groups up to 8 passengers with luggage",
+      "passengers": "4-8 passengers"
+    },
+    "bus": {
+      "title": "Bus",
+      "description": "Large coach for big groups up to 20 passengers",
+      "passengers": "9-20 passengers"
+    }
+  },
+  "pricing": {
+    "title": "Transparent Pricing",
+    "subtitle": "No hidden fees - see our prices upfront",
+    "vehicle": "Vehicle Type",
+    "passengers": "Passengers",
+    "route": "Route",
+    "price": "Price",
+    "sedan": "Sedan",
+    "van": "Van/Minibus",
+    "bus": "Bus",
+    "marsaAirportToMakadi": "Marsa Alam Airport → Makadi Bay",
+    "marsaAirportToSoma": "Marsa Alam Airport → Soma Bay",
+    "marsaAirportToSafaga": "Marsa Alam Airport → Safaga",
+    "hurghadaAirportToMakadi": "Hurghada Airport → Makadi Bay",
+    "hurghadaAirportToSoma": "Hurghada Airport → Soma Bay",
+    "hurghadaAirportToElGouna": "Hurghada Airport → El Gouna",
+    "perTrip": "per trip",
+    "oneWay": "One Way"
+  },
+  "carTypes": {
+    "title": "Our Fleet",
+    "subtitle": "Modern, comfortable vehicles for every group size"
+  },
+  "whyUs": {
+    "title": "Why Choose Pureway Travel?",
+    "flightMonitoring": {
+      "title": "Flight Monitoring",
+      "description": "We track your flight and adjust pickup time if there are delays"
+    },
+    "noHiddenFees": {
+      "title": "No Hidden Fees",
+      "description": "The price you see is the price you pay - transparent pricing"
+    },
+    "professionalDrivers": {
+      "title": "Professional Drivers",
+      "description": "Experienced, licensed drivers who know the area perfectly"
+    },
+    "modernFleet": {
+      "title": "Modern Fleet",
+      "description": "Clean, air-conditioned vehicles maintained to the highest standards"
+    }
+  },
+  "booking": {
+    "title": "Book Your Transfer",
+    "subtitle": "Fill out the form and we'll contact you via WhatsApp",
+    "transferType": "Transfer Type",
+    "oneWay": "One Way",
+    "return": "Return",
+    "pickupFrom": "Pickup From",
+    "dropoffTo": "Drop-off To",
+    "pickupDate": "Pickup Date",
+    "pickupTime": "Pickup Time",
+    "flightNumber": "Flight Number",
+    "passengers": "Number of Passengers",
+    "vehicleType": "Vehicle Type",
+    "sedan": "Sedan (1-3 passengers)",
+    "minibus": "Minibus (4-8 passengers)",
+    "bus": "Bus (9-20 passengers)",
+    "submit": "Send Booking Request via WhatsApp",
+    "locations": {
+      "marsaAirport": "Marsa Alam Airport",
+      "hurghadaAirport": "Hurghada Airport",
+      "makadiBay": "Makadi Bay",
+      "somaBay": "Soma Bay",
+      "safaga": "Safaga",
+      "elGouna": "El Gouna",
+      "sahl": "Sahl Hasheesh",
+      "downtown": "Hurghada Downtown"
+    }
+  },
+  "about": {
+    "title": "About Pureway Travel",
+    "story": "Welcome to Pureway Travel - your trusted partner for airport transfers in Egypt. We are a local Egyptian company specializing in private transportation services for tourists arriving at Marsa Alam and Hurghada airports.",
+    "mission": "Our mission is simple: to provide safe, reliable, and comfortable airport transfers that start your Egyptian vacation on the right foot. With years of experience in the tourism industry, we understand what travelers need.",
+    "expertise": "Local Expertise",
+    "expertiseText": "As a locally-owned business, we have deep knowledge of the Red Sea region. Our drivers know every hotel, resort, and destination, ensuring you reach your destination efficiently and safely.",
+    "commitment": "Our Commitment",
+    "commitmentText": "We are committed to excellence in every transfer. From the moment you book until you reach your destination, we ensure a smooth, professional experience. Your comfort and safety are our top priorities."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch - we're here to help!",
+    "whatsapp": "Message us on WhatsApp",
+    "whatsappText": "The fastest way to reach us. Click below to start a conversation.",
+    "phone": "Phone",
+    "email": "Email",
+    "social": "Follow Us",
+    "getInTouch": "Get in Touch",
+    "description": "Have questions about our services? Want to make a booking? We're here to help 24/7."
+  },
+  "footer": {
+    "tagline": "Your reliable airport transfer partner in Egypt",
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved."
+  }
+}

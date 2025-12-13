@@ -1,0 +1,142 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const lang = 'en';
+const translations = await import(`../../translations/${lang}.json`);
+const t = translations.default;
+---
+
+<Layout title={t.about.title} lang={lang}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{t.about.title}</h1>
+    </div>
+  </section>
+
+  <section class="about-content">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>{t.about.title}</h2>
+          <p>{t.about.story}</p>
+          <p>{t.about.mission}</p>
+        </div>
+        <div class="about-image">
+          <img src="/images/header.jpg" alt="Pureway Travel" onerror="this.style.display='none'">
+        </div>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-map-marked-alt"></i>
+          </div>
+          <h3>{t.about.expertise}</h3>
+          <p>{t.about.expertiseText}</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <h3>{t.about.commitment}</h3>
+          <p>{t.about.commitmentText}</p>
+        </div>
+      </div>
+
+      <div class="cta-section">
+        <h2>Ready to Book Your Transfer?</h2>
+        <a href={`/${lang}/#booking`} class="btn btn-whatsapp">
+          <i class="fab fa-whatsapp"></i>
+          Book Now via WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #0d3a7a 100%);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+  }
+
+  .page-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .about-content {
+    padding: 80px 0;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    margin-bottom: 60px;
+  }
+
+  .about-text h2 {
+    color: var(--primary-blue);
+    margin-bottom: 20px;
+  }
+
+  .about-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .about-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+
+  .value-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    text-align: center;
+  }
+
+  .value-icon {
+    font-size: 3rem;
+    color: var(--secondary-gold);
+    margin-bottom: 20px;
+  }
+
+  .value-card h3 {
+    color: var(--primary-blue);
+    margin-bottom: 15px;
+  }
+
+  .cta-section {
+    text-align: center;
+    padding: 60px 40px;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #0d3a7a 100%);
+    border-radius: 15px;
+    color: white;
+  }
+
+  .cta-section h2 {
+    margin-bottom: 30px;
+    color: white;
+  }
+
+  @media (max-width: 768px) {
+    .about-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

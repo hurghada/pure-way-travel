@@ -1,0 +1,172 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const lang = 'en';
+const translations = await import(`../../translations/${lang}.json`);
+const t = translations.default;
+---
+
+<Layout title={t.contact.title} lang={lang}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{t.contact.title}</h1>
+      <p>{t.contact.subtitle}</p>
+    </div>
+  </section>
+
+  <section class="contact-content">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- WhatsApp Card -->
+        <div class="contact-card whatsapp-card">
+          <div class="contact-icon">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <h3>{t.contact.whatsapp}</h3>
+          <p>{t.contact.whatsappText}</p>
+          <a href="https://wa.me/201112208447" target="_blank" class="btn btn-whatsapp">
+            <i class="fab fa-whatsapp"></i>
+            Open WhatsApp
+          </a>
+        </div>
+
+        <!-- Contact Info Cards -->
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-phone"></i>
+          </div>
+          <h3>{t.contact.phone}</h3>
+          <a href="tel:+201112208447">+20 111 220 8447</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h3>{t.contact.email}</h3>
+          <a href="mailto:purewaytravel@gmail.com">purewaytravel@gmail.com</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fab fa-instagram"></i>
+          </div>
+          <h3>{t.contact.social}</h3>
+          <a href="https://www.instagram.com/pureway.travel" target="_blank">@pureway.travel</a>
+        </div>
+      </div>
+
+      <div class="contact-info-section">
+        <h2>{t.contact.getInTouch}</h2>
+        <p>{t.contact.description}</p>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #0d3a7a 100%);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+  }
+
+  .page-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+
+  .page-hero p {
+    font-size: 1.2rem;
+  }
+
+  .contact-content {
+    padding: 80px 0;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+
+  .contact-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+
+  .contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .whatsapp-card {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, var(--whatsapp-green) 0%, #1da851 100%);
+    color: white;
+  }
+
+  .whatsapp-card h3,
+  .whatsapp-card p {
+    color: white;
+  }
+
+  .contact-icon {
+    font-size: 3rem;
+    color: var(--primary-blue);
+    margin-bottom: 20px;
+  }
+
+  .whatsapp-card .contact-icon {
+    color: white;
+  }
+
+  .contact-card h3 {
+    color: var(--primary-blue);
+    margin-bottom: 15px;
+  }
+
+  .contact-card a {
+    color: var(--text-dark);
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+
+  .contact-card a:hover {
+    color: var(--primary-blue);
+  }
+
+  .contact-info-section {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .contact-info-section h2 {
+    color: var(--primary-blue);
+    margin-bottom: 20px;
+  }
+
+  .contact-info-section p {
+    font-size: 1.1rem;
+    color: #666;
+  }
+
+  @media (max-width: 768px) {
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .whatsapp-card {
+      grid-column: 1;
+    }
+  }
+</style>

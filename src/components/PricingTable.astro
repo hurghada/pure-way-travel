@@ -1,0 +1,206 @@
+---
+interface Props {
+  lang: string;
+}
+
+const { lang } = Astro.props;
+const translations = await import(`../translations/${lang}.json`);
+const t = translations.default;
+
+const pricingData = [
+  {
+    route: t.pricing.marsaAirportToMakadi,
+    sedan: "€45",
+    van: "€65",
+    bus: "€95"
+  },
+  {
+    route: t.pricing.marsaAirportToSoma,
+    sedan: "€40",
+    van: "€60",
+    bus: "€90"
+  },
+  {
+    route: t.pricing.marsaAirportToSafaga,
+    sedan: "€35",
+    van: "€55",
+    bus: "€85"
+  },
+  {
+    route: t.pricing.hurghadaAirportToMakadi,
+    sedan: "€25",
+    van: "€40",
+    bus: "€65"
+  },
+  {
+    route: t.pricing.hurghadaAirportToSoma,
+    sedan: "€30",
+    van: "€45",
+    bus: "€70"
+  },
+  {
+    route: t.pricing.hurghadaAirportToElGouna,
+    sedan: "€35",
+    van: "€50",
+    bus: "€75"
+  }
+];
+---
+
+<style>
+  .pricing-section {
+    background: var(--bg-light);
+    padding: 80px 0;
+  }
+
+  .pricing-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+  }
+
+  .pricing-intro p {
+    color: #666;
+    font-size: 1.1rem;
+  }
+
+  .pricing-table-wrapper {
+    overflow-x: auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  thead {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #0d3a7a 100%);
+    color: white;
+  }
+
+  th {
+    padding: 20px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+
+  tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+    transition: background 0.3s ease;
+  }
+
+  tbody tr:hover {
+    background: #f5f8ff;
+  }
+
+  tbody tr:last-child {
+    border-bottom: none;
+  }
+
+  td {
+    padding: 20px;
+  }
+
+  .route-cell {
+    font-weight: 500;
+    color: var(--text-dark);
+  }
+
+  .price-cell {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--primary-blue);
+  }
+
+  .vehicle-header {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .vehicle-name {
+    font-size: 1.1rem;
+  }
+
+  .vehicle-capacity {
+    font-size: 0.85rem;
+    font-weight: 400;
+    opacity: 0.9;
+  }
+
+  .note {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff3cd;
+    border-left: 4px solid var(--secondary-gold);
+    border-radius: 8px;
+    color: #856404;
+  }
+
+  @media (max-width: 768px) {
+    th, td {
+      padding: 15px 10px;
+      font-size: 0.9rem;
+    }
+
+    .price-cell {
+      font-size: 1rem;
+    }
+  }
+</style>
+
+<section class="pricing-section">
+  <div class="container">
+    <h2 class="section-title">{t.pricing.title}</h2>
+    <div class="pricing-intro">
+      <p>{t.pricing.subtitle}</p>
+    </div>
+
+    <div class="pricing-table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>{t.pricing.route}</th>
+            <th>
+              <div class="vehicle-header">
+                <span class="vehicle-name">{t.pricing.sedan}</span>
+                <span class="vehicle-capacity">1-3 {t.pricing.passengers}</span>
+              </div>
+            </th>
+            <th>
+              <div class="vehicle-header">
+                <span class="vehicle-name">{t.pricing.van}</span>
+                <span class="vehicle-capacity">4-8 {t.pricing.passengers}</span>
+              </div>
+            </th>
+            <th>
+              <div class="vehicle-header">
+                <span class="vehicle-name">{t.pricing.bus}</span>
+                <span class="vehicle-capacity">9-20 {t.pricing.passengers}</span>
+              </div>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {pricingData.map(row => (
+            <tr>
+              <td class="route-cell">{row.route}</td>
+              <td class="price-cell">{row.sedan}</td>
+              <td class="price-cell">{row.van}</td>
+              <td class="price-cell">{row.bus}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <strong><i class="fas fa-info-circle"></i> Note:</strong> Prices shown are for {t.pricing.oneWay} transfers. Return trips available at discounted rates. Contact us for custom routes.
+    </div>
+  </div>
+</section>

@@ -1,0 +1,127 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "bookNow": "Jetzt buchen"
+  },
+  "hero": {
+    "title": "Zuverlässige Flughafentransfers in Marsa Alam & Hurghada",
+    "subtitle": "Professioneller, sicherer und komfortabler Transport für Touristen in Ägypten",
+    "cta": "Transfer buchen"
+  },
+  "services": {
+    "title": "Unsere Dienstleistungen",
+    "taxi": {
+      "title": "Privattaxi",
+      "description": "Komfortable Limousine für bis zu 3 Passagiere mit Gepäck",
+      "passengers": "1-3 Passagiere"
+    },
+    "minibus": {
+      "title": "Minibus",
+      "description": "Geräumiger Van für Gruppen bis zu 8 Passagiere mit Gepäck",
+      "passengers": "4-8 Passagiere"
+    },
+    "bus": {
+      "title": "Bus",
+      "description": "Großer Reisebus für große Gruppen bis zu 20 Passagiere",
+      "passengers": "9-20 Passagiere"
+    }
+  },
+  "pricing": {
+    "title": "Transparente Preise",
+    "subtitle": "Keine versteckten Gebühren - sehen Sie unsere Preise im Voraus",
+    "vehicle": "Fahrzeugtyp",
+    "passengers": "Passagiere",
+    "route": "Route",
+    "price": "Preis",
+    "sedan": "Limousine",
+    "van": "Van/Minibus",
+    "bus": "Bus",
+    "marsaAirportToMakadi": "Flughafen Marsa Alam → Makadi Bay",
+    "marsaAirportToSoma": "Flughafen Marsa Alam → Soma Bay",
+    "marsaAirportToSafaga": "Flughafen Marsa Alam → Safaga",
+    "hurghadaAirportToMakadi": "Flughafen Hurghada → Makadi Bay",
+    "hurghadaAirportToSoma": "Flughafen Hurghada → Soma Bay",
+    "hurghadaAirportToElGouna": "Flughafen Hurghada → El Gouna",
+    "perTrip": "pro Fahrt",
+    "oneWay": "Einfache Fahrt"
+  },
+  "carTypes": {
+    "title": "Unsere Flotte",
+    "subtitle": "Moderne, komfortable Fahrzeuge für jede Gruppengröße"
+  },
+  "whyUs": {
+    "title": "Warum Pureway Travel?",
+    "flightMonitoring": {
+      "title": "Flugüberwachung",
+      "description": "Wir verfolgen Ihren Flug und passen die Abholzeit bei Verspätungen an"
+    },
+    "noHiddenFees": {
+      "title": "Keine versteckten Gebühren",
+      "description": "Der Preis, den Sie sehen, ist der Preis, den Sie zahlen - transparente Preisgestaltung"
+    },
+    "professionalDrivers": {
+      "title": "Professionelle Fahrer",
+      "description": "Erfahrene, lizenzierte Fahrer, die die Gegend perfekt kennen"
+    },
+    "modernFleet": {
+      "title": "Moderne Flotte",
+      "description": "Saubere, klimatisierte Fahrzeuge nach höchsten Standards gewartet"
+    }
+  },
+  "booking": {
+    "title": "Transfer buchen",
+    "subtitle": "Füllen Sie das Formular aus und wir kontaktieren Sie über WhatsApp",
+    "transferType": "Transfer-Typ",
+    "oneWay": "Einfache Fahrt",
+    "return": "Hin- und Rückfahrt",
+    "pickupFrom": "Abholung von",
+    "dropoffTo": "Ziel",
+    "pickupDate": "Abholdatum",
+    "pickupTime": "Abholzeit",
+    "flightNumber": "Flugnummer",
+    "passengers": "Anzahl der Passagiere",
+    "vehicleType": "Fahrzeugtyp",
+    "sedan": "Limousine (1-3 Passagiere)",
+    "minibus": "Minibus (4-8 Passagiere)",
+    "bus": "Bus (9-20 Passagiere)",
+    "submit": "Buchungsanfrage über WhatsApp senden",
+    "locations": {
+      "marsaAirport": "Flughafen Marsa Alam",
+      "hurghadaAirport": "Flughafen Hurghada",
+      "makadiBay": "Makadi Bay",
+      "somaBay": "Soma Bay",
+      "safaga": "Safaga",
+      "elGouna": "El Gouna",
+      "sahl": "Sahl Hasheesh",
+      "downtown": "Hurghada Innenstadt"
+    }
+  },
+  "about": {
+    "title": "Über Pureway Travel",
+    "story": "Willkommen bei Pureway Travel - Ihrem vertrauenswürdigen Partner für Flughafentransfers in Ägypten. Wir sind ein lokales ägyptisches Unternehmen, das sich auf private Transportdienstleistungen für Touristen spezialisiert hat, die an den Flughäfen Marsa Alam und Hurghada ankommen.",
+    "mission": "Unsere Mission ist einfach: sichere, zuverlässige und komfortable Flughafentransfers bereitzustellen, die Ihren ägyptischen Urlaub perfekt beginnen lassen. Mit jahrelanger Erfahrung in der Tourismusbranche verstehen wir, was Reisende brauchen.",
+    "expertise": "Lokale Expertise",
+    "expertiseText": "Als lokal ansässiges Unternehmen haben wir tiefgreifende Kenntnisse der Region am Roten Meer. Unsere Fahrer kennen jedes Hotel, Resort und Ziel und stellen sicher, dass Sie Ihr Ziel effizient und sicher erreichen.",
+    "commitment": "Unser Engagement",
+    "commitmentText": "Wir sind bei jedem Transfer Exzellenz verpflichtet. Vom Moment der Buchung bis zur Ankunft an Ihrem Ziel sorgen wir für ein reibungsloses, professionelles Erlebnis. Ihr Komfort und Ihre Sicherheit sind unsere obersten Prioritäten."
+  },
+  "contact": {
+    "title": "Kontaktieren Sie uns",
+    "subtitle": "Melden Sie sich - wir sind hier, um zu helfen!",
+    "whatsapp": "Nachricht über WhatsApp",
+    "whatsappText": "Der schnellste Weg, uns zu erreichen. Klicken Sie unten, um ein Gespräch zu beginnen.",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "social": "Folgen Sie uns",
+    "getInTouch": "Kontakt aufnehmen",
+    "description": "Haben Sie Fragen zu unseren Dienstleistungen? Möchten Sie eine Buchung vornehmen? Wir sind rund um die Uhr für Sie da."
+  },
+  "footer": {
+    "tagline": "Ihr zuverlässiger Partner für Flughafentransfers in Ägypten",
+    "quickLinks": "Schnelllinks",
+    "followUs": "Folgen Sie uns",
+    "rights": "Alle Rechte vorbehalten."
+  }
+}

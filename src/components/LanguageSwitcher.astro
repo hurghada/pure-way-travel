@@ -1,0 +1,45 @@
+---
+interface Props {
+  lang: string;
+}
+
+const { lang } = Astro.props;
+const currentPath = Astro.url.pathname;
+const pathWithoutLang = currentPath.replace(/^\/(en|de|pl)/, '');
+---
+
+<style>
+  .lang-switcher {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+  }
+
+  .lang-btn {
+    padding: 5px 10px;
+    border: 2px solid var(--primary-blue);
+    background: white;
+    color: var(--primary-blue);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+
+  .lang-btn:hover {
+    background: var(--primary-blue);
+    color: white;
+  }
+
+  .lang-btn.active {
+    background: var(--primary-blue);
+    color: white;
+  }
+</style>
+
+<div class="lang-switcher">
+  <a href={`/en${pathWithoutLang}`} class={`lang-btn ${lang === 'en' ? 'active' : ''}`}>EN</a>
+  <a href={`/de${pathWithoutLang}`} class={`lang-btn ${lang === 'de' ? 'active' : ''}`}>DE</a>
+  <a href={`/pl${pathWithoutLang}`} class={`lang-btn ${lang === 'pl' ? 'active' : ''}`}>PL</a>
+</div>

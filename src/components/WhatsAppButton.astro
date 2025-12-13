@@ -1,0 +1,70 @@
+---
+interface Props {
+  lang: string;
+}
+
+const { lang } = Astro.props;
+---
+
+<style>
+  .whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 999;
+  }
+
+  .whatsapp-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background: var(--whatsapp-green);
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 2rem;
+    box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+  }
+
+  .whatsapp-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 30px rgba(37, 211, 102, 0.6);
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+    }
+    50% {
+      box-shadow: 0 5px 30px rgba(37, 211, 102, 0.7);
+    }
+  }
+
+  @media (max-width: 768px) {
+    .whatsapp-float {
+      bottom: 20px;
+      right: 20px;
+    }
+
+    .whatsapp-btn {
+      width: 55px;
+      height: 55px;
+      font-size: 1.8rem;
+    }
+  }
+</style>
+
+<div class="whatsapp-float">
+  <a 
+    href="https://wa.me/201112208447?text=Hi%20Pureway%20Travel!%20I%20would%20like%20to%20book%20an%20airport%20transfer." 
+    target="_blank"
+    class="whatsapp-btn"
+    aria-label="Contact us on WhatsApp"
+  >
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>

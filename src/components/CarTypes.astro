@@ -1,0 +1,155 @@
+---
+interface Props {
+  lang: string;
+}
+
+const { lang } = Astro.props;
+const translations = await import(`../translations/${lang}.json`);
+const t = translations.default;
+---
+
+<style>
+  .car-types-section {
+    padding: 80px 0;
+    background: white;
+  }
+
+  .car-types-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+  }
+
+  .car-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+  }
+
+  .car-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-blue);
+  }
+
+  .car-icon {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #0d3a7a 100%);
+    padding: 40px;
+    text-align: center;
+    color: white;
+    font-size: 4rem;
+  }
+
+  .car-content {
+    padding: 30px;
+  }
+
+  .car-content h3 {
+    color: var(--primary-blue);
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+  }
+
+  .car-features {
+    list-style: none;
+    margin: 20px 0;
+  }
+
+  .car-features li {
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #666;
+  }
+
+  .car-features i {
+    color: var(--secondary-gold);
+    font-size: 1.2rem;
+  }
+
+  .capacity-badge {
+    display: inline-block;
+    background: var(--secondary-gold);
+    color: var(--text-dark);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+    margin-top: 15px;
+  }
+</style>
+
+<section class="car-types-section">
+  <div class="container">
+    <h2 class="section-title">{t.carTypes.title}</h2>
+    <p class="text-center" style="color: #666; font-size: 1.1rem; margin-top: -30px; margin-bottom: 20px;">
+      {t.carTypes.subtitle}
+    </p>
+
+    <div class="car-types-grid">
+      <!-- Sedan -->
+      <div class="car-card">
+        <div class="car-icon">
+          <i class="fas fa-car"></i>
+        </div>
+        <div class="car-content">
+          <h3>{t.services.taxi.title}</h3>
+          <p>{t.services.taxi.description}</p>
+          <ul class="car-features">
+            <li><i class="fas fa-check-circle"></i> Comfortable sedan vehicles</li>
+            <li><i class="fas fa-check-circle"></i> Air conditioning</li>
+            <li><i class="fas fa-check-circle"></i> Spacious trunk for luggage</li>
+            <li><i class="fas fa-check-circle"></i> Professional driver</li>
+          </ul>
+          <span class="capacity-badge">
+            <i class="fas fa-users"></i> {t.services.taxi.passengers}
+          </span>
+        </div>
+      </div>
+
+      <!-- Minibus -->
+      <div class="car-card">
+        <div class="car-icon">
+          <i class="fas fa-van-shuttle"></i>
+        </div>
+        <div class="car-content">
+          <h3>{t.services.minibus.title}</h3>
+          <p>{t.services.minibus.description}</p>
+          <ul class="car-features">
+            <li><i class="fas fa-check-circle"></i> Spacious van/minibus</li>
+            <li><i class="fas fa-check-circle"></i> Air conditioning</li>
+            <li><i class="fas fa-check-circle"></i> Large luggage capacity</li>
+            <li><i class="fas fa-check-circle"></i> Perfect for families</li>
+          </ul>
+          <span class="capacity-badge">
+            <i class="fas fa-users"></i> {t.services.minibus.passengers}
+          </span>
+        </div>
+      </div>
+
+      <!-- Bus -->
+      <div class="car-card">
+        <div class="car-icon">
+          <i class="fas fa-bus"></i>
+        </div>
+        <div class="car-content">
+          <h3>{t.services.bus.title}</h3>
+          <p>{t.services.bus.description}</p>
+          <ul class="car-features">
+            <li><i class="fas fa-check-circle"></i> Large coach bus</li>
+            <li><i class="fas fa-check-circle"></i> Climate controlled</li>
+            <li><i class="fas fa-check-circle"></i> Massive luggage space</li>
+            <li><i class="fas fa-check-circle"></i> Ideal for big groups</li>
+          </ul>
+          <span class="capacity-badge">
+            <i class="fas fa-users"></i> {t.services.bus.passengers}
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
